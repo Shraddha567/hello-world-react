@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/hello-world-react/static/css/main.1f2ad583.css",
+    "main.js": "/hello-world-react/static/js/main.71480b86.js",
+    "static/js/453.958dfb8e.chunk.js": "/hello-world-react/static/js/453.958dfb8e.chunk.js",
+    "index.html": "/hello-world-react/index.html",
+    "main.1f2ad583.css.map": "/hello-world-react/static/css/main.1f2ad583.css.map",
+    "main.71480b86.js.map": "/hello-world-react/static/js/main.71480b86.js.map",
+    "453.958dfb8e.chunk.js.map": "/hello-world-react/static/js/453.958dfb8e.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1f2ad583.css",
+    "static/js/main.71480b86.js"
+  ]
+}
